@@ -1,0 +1,9 @@
+{
+  "name": "bus-wise-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local BUS-WISE bus planning demo",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

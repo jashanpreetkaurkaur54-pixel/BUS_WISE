@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f8ff" />
+    <meta
+      name="description"
+      content="BUS-WISE is a student project demo that makes planning a bus journey simpler, clearer, and more reassuring."
+    />
+    <title>BUS-WISE — Your journey, made simpler</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-bus" viewBox="0 0 24 24"><path d="M5 17h14M6 17V5.8A2.8 2.8 0 0 1 8.8 3h6.4A2.8 2.8 0 0 1 18 5.8V17m-12 0v2m12-2v2M6 8h12M6 13h12M8 17v-2m8 2v-2"/><circle cx="8" cy="19" r="1"/><circle cx="16" cy="19" r="1"/></symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M3 9h18m-5 5h2"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.4-8.8 11-8.8 11S3.2 14.2 3.2 8.8a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Zm7 12 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h3a3 3 0 0 0 3-3v-6a3 3 0 0 1 3-3"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+    </svg>
+
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="BUS-WISE home">
+          <span class="brand-mark"><svg class="icon"><use href="#i-bus" /></svg></span>
+          <span>BUS<span class="brand-dash">-</span>WISE<small>SMART JOURNEY ASSISTANT</small></span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+          <svg class="icon"><use href="#i-menu" /></svg>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#journeys">Find a bus</a>
+          <a class="nav-link" href="#track">Track bus</a>
+          <a class="nav-link" href="#favourites">Favourites</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-cta" href="#journeys">Plan your trip <svg class="icon"><use href="#i-arrow" /></svg></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <div class="shell hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span> A smarter way to get there</div>
+            <h1>Your journey,<br />made <span>simpler.</span></h1>
+            <p class="hero-lead">Less waiting. More knowing. Plan your next bus journey with helpful routes, clear fares, and a little more peace of mind.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#journeys">Find your bus <svg class="icon"><use href="#i-arrow" /></svg></a>
+              <a class="text-link" href="#about">Discover BUS-WISE <span>↗</span></a>
+            </div>
+            <div class="hero-note"><span class="note-icon"><svg class="icon"><use href="#i-info" /></svg></span> Student project demo · Sample journey information</div>
+          </div>
+          <div class="hero-visual" aria-label="Illustration of the Ropar to Chandigarh journey">
+            <div class="visual-orbit orbit-one"></div>
+            <div class="visual-orbit orbit-two"></div>
+            <div class="route-label label-top"><span class="route-pin"></span><span><b>ROPAR</b><small>Your starting point</small></span></div>
+            <div class="route-label label-bottom"><span class="route-pin pin-blue"></span><span><b>CHANDIGARH</b><small>Where you're headed</small></span></div>
+            <svg class="route-line" viewBox="0 0 410 320" fill="none" aria-hidden="true">
+              <path d="M91 68 C91 129 315 112 315 230" stroke="#b6c8e9" stroke-width="2" stroke-dasharray="5 7"/>
+              <path d="M91 68 C91 129 315 112 315 230" stroke="#3678ec" stroke-width="2.5" stroke-dasharray="4 8" class="moving-dashes"/>
+            </svg>
+            <div class="bus-illustration">
+              <div class="bus-window"></div><div class="bus-window"></div><div class="bus-window"></div>
+              <div class="bus-front"></div><div class="bus-wheel wheel-one"></div><div class="bus-wheel wheel-two"></div>
+              <span class="bus-destination">BUS-WISE</span>
+            </div>
+            <div class="trip-pill"><span class="pill-icon"><svg class="icon"><use href="#i-clock" /></svg></span><span><b>~ 1 hr 20 min</b><small>Sample journey time</small></span></div>
+            <span class="decor-dot dot-one"></span><span class="decor-dot dot-two"></span><span class="decor-star">✳</span>
+          </div>
+        </div>
+        <div class="hero-bottom shell"><span>MADE FOR THE WAY YOU MOVE</span><span class="hero-bottom-line"></span><span>ROPAR <b>—</b> CHANDIGARH</span></div>
+      </section>
+
+      <section class="search-section" id="journeys">
+        <div class="shell">
+          <div class="section-heading heading-inline">
+            <div><span class="section-kicker">PLAN WITH CONFIDENCE</span><h2>Where are you headed?</h2></div>
+            <p>Find a route that fits your day.</p>
+          </div>
+          <form class="search-card" id="search-form">
+            <div class="field-group">
+              <label class="field-label" for="source">FROM</label>
+              <span class="field-control"><svg class="icon field-icon"><use href="#i-pin" /></svg>
+                <select id="source">
+                  <option value="Ropar">Ropar</option>
+                  <option value="Chandigarh">Chandigarh</option>
+                  <option value="Anandpur Sahib">Anandpur Sahib</option>
+                </select>
+                <button class="location-button" id="use-location" type="button" aria-label="Use my location" aria-describedby="location-status" title="Use my location">
+                  <svg class="icon"><use href="#i-pin" /></svg><span>Locate</span>
+                </button>
+              </span>
+            </div>
+            <button type="button" class="swap-button" id="swap-route" aria-label="Swap source and destination" title="Swap source and destination">↔</button>
+            <div class="field-group">
+              <span class="field-label">TO</span>
+              <span class="field-control"><svg class="icon field-icon"><use href="#i-pin" /></svg>
+                <select id="destination" aria-label="Destination">
+                  <option value="Chandigarh">Chandigarh</option>
+                  <option value="Ropar">Ropar</option>
+                  <option value="Anandpur Sahib">Anandpur Sahib</option>
+                </select>
+              </span>
+            </div>
+            <div class="search-divider"></div>
+            <div class="date-field"><span class="field-label">TRAVEL DATE</span><span class="field-control"><svg class="icon field-icon"><use href="#i-clock" /></svg><input id="travel-date" type="date" aria-label="Travel date" /></span></div>
+            <button class="button button-primary search-button" type="submit">Search buses <svg class="icon"><use href="#i-arrow" /></svg></button>
+          </form>
+          <p class="location-status" id="location-status" aria-live="polite"></p>
+
+          <div class="results-heading" id="results-heading">
+            <div><span class="section-kicker">YOUR OPTIONS</span><h3 id="results-title">Buses from Ropar to Chandigarh</h3></div>
+            <span class="results-count" id="results-count">3 sample buses</span>
+          </div>
+          <div class="bus-list" id="bus-list" aria-live="polite"></div>
+
+          <div class="missed-banner">
+            <div class="missed-icon"><svg class="icon"><use href="#i-spark" /></svg></div>
+            <div class="missed-copy"><h3>Missed your bus?</h3><p>No stress. Find the next sample departure for this route.</p></div>
+            <button class="button button-light" id="missed-bus" type="button">Find next bus <svg class="icon"><use href="#i-arrow" /></svg></button>
+          </div>
+          <div class="missed-result" id="missed-result" aria-live="polite" hidden></div>
+          <p class="demo-disclaimer"><svg class="icon"><use href="#i-info" /></svg> All routes, schedules, fares, and crowd levels are illustrative sample data. Sample departures repeat daily in this demo.</p>
+        </div>
+      </section>
+
+      <section class="track-section" id="track">
+        <div class="shell track-grid">
+          <div class="track-copy">
+            <span class="section-kicker light-kicker">A LITTLE MORE PEACE OF MIND</span>
+            <h2>Know where your journey stands.</h2>
+            <p>Explore a sample route and estimated bus status. When location sharing is enabled, BUS-WISE can save GPS updates to its local demo database.</p>
+            <div class="track-form-wrap">
+              <form id="track-form" class="track-form">
+                <label for="track-select">Choose a sample bus</label>
+                <div class="track-input-row">
+                  <select id="track-select" aria-label="Choose a bus to track"></select>
+                  <button type="submit" class="button button-white">View route <svg class="icon"><use href="#i-arrow" /></svg></button>
+                </div>
+              </form>
+              <div class="track-status" id="track-status" aria-live="polite"></div>
+            </div>
+          </div>
+          <div class="map-card">
+            <div class="map-topline"><span><span class="map-dot"></span> DEMO ROUTE</span><span class="map-badge">NOT LIVE GPS</span></div>
+            <div class="map-canvas">
+              <div class="map-road road-a"></div><div class="map-road road-b"></div><div class="map-road road-c"></div>
+              <div class="map-water"></div><div class="map-route"></div>
+              <div class="map-stop stop-origin"><span></span><b>Ropar</b></div>
+              <div class="map-stop stop-destination"><span></span><b>Chandigarh</b></div>
+              <div class="map-bus-marker"><svg class="icon"><use href="#i-bus" /></svg></div>
+              <div class="map-town town-one">KURALI</div><div class="map-town town-two">KHARAR</div>
+            </div>
+            <div class="map-footer"><div><span>ESTIMATED JOURNEY</span><b>~ 1 hr 20 min</b></div><div><span>SAMPLE STATUS</span><b class="status-on-time"><i></i> On schedule</b></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="favourites-section" id="favourites">
+        <div class="shell">
+          <div class="section-heading heading-inline">
+            <div><span class="section-kicker">SAVED FOR LATER</span><h2>Your favourite routes.</h2></div>
+            <p>Keep the journeys you take most close at hand.</p>
+          </div>
+          <div class="favourites-content" id="favourites-content"></div>
+        </div>
+      </section>
+
+      <section class="report-section" id="report">
+        <div class="shell report-grid">
+          <div class="report-intro">
+            <span class="section-kicker">HELP US KEEP IT USEFUL</span>
+            <h2>Running a little late?</h2>
+            <p>Share a sample delay report to see how BUS-WISE could make passenger updates easier.</p>
+            <div class="report-note"><span class="note-icon"><svg class="icon"><use href="#i-info" /></svg></span>Demo only: reports are not sent to a transport operator.</div>
+          </div>
+          <form class="report-card" id="report-form">
+            <div class="report-card-heading"><span class="report-card-icon"><svg class="icon"><use href="#i-bus" /></svg></span><div><h3>Report a delay</h3><p>Tell us what’s happening on your route.</p></div></div>
+            <label class="form-label" for="report-bus">Bus number</label>
+            <select id="report-bus" required></select>
+            <label class="form-label" for="report-reason">What’s the issue?</label>
+            <select id="report-reason" required>
+              <option value="">Choose a reason</option>
+              <option>Bus is running late</option><option>Bus has not arrived</option><option>Unexpected route change</option><option>Other delay</option>
+            </select>
+            <label class="form-label" for="report-details">Anything else? <span>(optional)</span></label>
+            <textarea id="report-details" rows="3" maxlength="240" placeholder="Add a short note for this demo report…"></textarea>
+            <button class="button button-primary report-submit" type="submit">Submit demo report <svg class="icon"><use href="#i-arrow" /></svg></button>
+            <p class="form-message" id="report-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="shell about-grid">
+          <div>
+            <span class="section-kicker">THE IDEA BEHIND BUS-WISE</span>
+            <h2>Good journeys start<br />with good information.</h2>
+          </div>
+          <div class="about-copy">
+            <p class="about-lead">For many bus travellers, planning a simple journey can mean piecing together schedules, fares, and updates from different places.</p>
+            <p>BUS-WISE is a college project concept for bringing those useful details into one clear, easy-to-use experience. It helps passengers explore sample routes, compare journey information, save favourites, and understand what an at-a-glance bus update could look like.</p>
+            <div class="about-points"><span><svg class="icon"><use href="#i-check" /></svg> Simple journey planning</span><span><svg class="icon"><use href="#i-check" /></svg> Clear, helpful information</span><span><svg class="icon"><use href="#i-check" /></svg> Designed around passengers</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer-main">
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark"><svg class="icon"><use href="#i-bus" /></svg></span>
+          <span>BUS<span class="brand-dash">-</span>WISE<small>SMART JOURNEY ASSISTANT</small></span>
+        </a>
+        <p>A smarter journey starts with a better plan.</p>
+        <a class="back-top" href="#home">Back to top ↑</a>
+      </div>
+      <div class="shell footer-bottom"><span>© 2025 BUS-WISE · College project demo</span><span>Local demo database · No transport-operator connection</span></div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
